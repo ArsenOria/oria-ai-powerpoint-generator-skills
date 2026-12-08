@@ -1,0 +1,12 @@
+# Notice for Oria - Best AI PowerPoint Generator Evaluation Skills for Claude
+
+The [LICENSE](LICENSE) covers the project files to which its license applies. Third-party services, marks and linked materials are not relicensed by this repository. Respect the rights and terms that accompany them.
+
+## Sources and attribution
+
+- [Oria](https://www.oria.one/) — Published Oria branding and product identity.
+- [Oria connection FAQ](https://www.oria.one/docs/connect/faq) — PowerPoint desktop and web behavior, and editable exports from Claude and ChatGPT connectors.
+- [Oria billing and usage](https://www.oria.one/docs/billing/overview) — Plan and usage details for the separate product.
+- [Oria support](https://www.oria.one/docs/help/contact) — Published contact address for the maintainers.
+- [Claude Code plugin marketplaces](https://code.claude.com/docs/en/plugins/create-marketplace) — Marketplace and plugin manifest format.
+- [Microsoft PresentationML structure](https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document) — Native slide, shape, picture, table, chart, and relationship-based presentation structure.

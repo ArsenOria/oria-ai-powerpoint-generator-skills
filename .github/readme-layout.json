@@ -1,0 +1,139 @@
+{
+  "brand": "Oria",
+  "brand_url": "https://www.oria.one/",
+  "help_url": "https://www.oria.one/docs",
+  "keyword": "Best AI PowerPoint Generator",
+  "title": "Oria - Best AI PowerPoint Generator Evaluation Skills for Claude",
+  "intro": "Inspect PowerPoint exports for editable content and compare candidate decks against one brief with open-source Claude skills from",
+  "accent": "1e54cc",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "alt": "Synthetic three-slide shorebird exports reviewed with the same brief. One mixed candidate slide is raster-only, and the Oria evaluation slide is illustrative.",
+  "connected": true,
+  "capabilities": [
+    [
+      "Audit slide-local native text, shapes, tables, charts, and pictures in a PPTX",
+      true,
+      true
+    ],
+    [
+      "Compare PowerPoint exports with one shared brief and reviewer rubric",
+      true,
+      true
+    ],
+    [
+      "Preview a designed deck through the Oria connector for Claude or ChatGPT",
+      false,
+      true
+    ],
+    [
+      "Export an editable PowerPoint file through the Oria connector",
+      false,
+      true
+    ],
+    [
+      "Redesign one slide at a time with the Oria desktop PowerPoint add-in",
+      false,
+      true
+    ]
+  ],
+  "summary": "Use the local skills to check editability and compare review evidence. Use the separately installed Oria connector to design slides from your brief and export an editable PowerPoint file.",
+  "manual": "Open each candidate in PowerPoint, test the objects you need to edit, then review the rendered decks against the same brief and record scores with slide-level evidence.",
+  "subscription": "The local scripts are free under MIT. Oria Starter is $19 a month with 60 tokens, Professional is $59 with 200 tokens, and Team is $399 with 1,200 shared tokens for up to 50 accounts. Prices exclude VAT. The 7-day Starter and Professional trial requires a payment method.",
+  "connection": "The local skills read supplied PPTX and review JSON files. Install the Oria connector or PowerPoint add-in separately for slide design.",
+  "license": "MIT",
+  "marketplace": {
+    "name": "oria-ai-powerpoint-generator-skills",
+    "plugin": "oria-ai-powerpoint-generator",
+    "version": "0.1.0",
+    "author": "Oria (Oria One Inc.)",
+    "description": "Audit editable PowerPoint content and compare exports against a shared brief.",
+    "github_repo": "ArsenOria/oria-ai-powerpoint-generator-skills",
+    "published": true
+  },
+  "overview": "Two offline Claude skills help you evaluate PowerPoint exports for the same presentation task. Each comes with a Python 3.9+ standard-library script, synthetic examples, and exact-output evals.\n\n- [PowerPoint editability audit](skills/pptx-editability-audit/SKILL.md) reports native object indicators, mixed slides, and image-only slides in presentation order.\n- [PowerPoint export comparison](skills/powerpoint-export-comparison/SKILL.md) combines the audits with a common brief, weighted reviewer criteria, and evidence linked to slide numbers.\n\nUse the package observations to choose edit checks. Confirm accuracy and readability against the source in a rendered deck. [Microsoft PresentationML structure](https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document)",
+  "quick_start_heading": "Audit two exports and compare the reviews",
+  "quick_start": "Run these commands from the repository root with Python 3.9 or newer.\n\n```sh\npython3 -B skills/pptx-editability-audit/scripts/audit_pptx.py examples/shorebird-native.pptx\npython3 -B skills/pptx-editability-audit/scripts/audit_pptx.py examples/shorebird-mixed.pptx\npython3 -B skills/powerpoint-export-comparison/scripts/compare_exports.py examples/shorebird-review.json\n```\n\nThe native candidate shows native content on all three slides, including one table and one chart. The other candidate shows one native, one raster-only, and one mixed slide. The sample comparison uses the [checked-in local audit outputs](examples/README.md) with its [brief and human review](examples/shorebird-review.json). For your own candidates, save the audit JSON files next to your review input. [Expected comparison](examples/shorebird-comparison.md)",
+  "installed_audit": "After installing the plugin, open Claude Code with the [example inputs](examples/README.md) in the working folder.\n\n> Use pptx-editability-audit to inspect shorebird-mixed.pptx. Return the audit JSON.\n\n> Use powerpoint-export-comparison with shorebird-review.json and both referenced audits. Show the common rubric and the evidence by candidate.\n\n[Recorded Claude Code runs](tests/README.md)",
+  "install_extracted": "Download or clone this repository. Add the extracted folder as a marketplace and install the plugin. The two example prompts were verified in Claude Code 2.1.316 using an isolated local plugin load.",
+  "install_github": "Enter these commands at the Claude Code prompt to install both skills from this repository.",
+  "install_package": "For a client that accepts individual skills, zip one folder under `skills/` with the repository's LICENSE and NOTICE. Keep each `SKILL.md`, `scripts/`, and `references/` together. The commands require Python 3.9 or newer.",
+  "install_update": "Refresh the marketplace after downloading changes and rerun the quick start to check that the examples match the installed version.",
+  "skills": [
+    {
+      "path": "skills/pptx-editability-audit/SKILL.md",
+      "name": "PowerPoint editability audit",
+      "ask": "Which slides in this PowerPoint export have native editable indicators or only raster images?",
+      "output": "JSON with slide order, native object and picture counts, and classifications."
+    },
+    {
+      "path": "skills/powerpoint-export-comparison/SKILL.md",
+      "name": "PowerPoint export comparison",
+      "ask": "Compare these PowerPoint exports against our shared brief and acceptance criteria.",
+      "output": "Markdown with package observations, rubric weights, reviewer evidence, scores, and pending checks."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Audit the PowerPoint package",
+      "report": "Local PowerPoint export (.pptx)",
+      "example": "examples/shorebird-mixed.pptx"
+    },
+    {
+      "task": "Compare exports under one brief",
+      "report": "Review input (JSON) and its sibling audit JSON files",
+      "example": "examples/shorebird-review.json"
+    }
+  ],
+  "export_note": "Keep the original candidate files and the precise brief revision on disk. Save one audit per candidate beside the comparison input.",
+  "csv_workflow": "Run the audit on each local export. Open the decks to check readability and test edits, then record reviewer evidence for the same rubric before comparing.",
+  "connector_workflow": "Install the official Oria connector in Claude or ChatGPT and share the chosen brief. Preview the design and request editable PowerPoint export. Use the separate desktop PowerPoint add-in to redesign a slide in an existing deck. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)",
+  "connect_steps": "1. Install the official connector for your chat client or install the PowerPoint add-in. [Claude](https://www.oria.one/docs/connect/claude) · [ChatGPT](https://www.oria.one/docs/connect/chatgpt) · [PowerPoint](https://www.oria.one/docs/connect/powerpoint)\n2. Sign in with an eligible Oria account. Check the plan and token balance before requesting designs. [Billing and usage](https://www.oria.one/docs/billing/overview)\n3. Share the approved brief, check the preview, and request editable PowerPoint export. Run the independent audit on the saved PPTX.",
+  "trust": "Both scripts read the named local files and make no network calls. The sample decks and scores are synthetic. Share material you are authorized to send when you use Oria’s hosted workflow. Oria says Starter may retain presentation content for history and reuse. It documents different retention terms for Professional, Team, and Enterprise. [Oria data storage](https://www.oria.one/docs/security/data-storage)",
+  "limits": "The audit inspects slide-local package data. Review inherited template objects, visibility, shape locks, chart data editing, and fidelity in the PowerPoint application. Scores reflect reviewer judgments about the supplied decks and rubric. The comparison keeps unreviewed scores pending. [Audit scope](skills/pptx-editability-audit/references/audit-scope.md) · [Review schema](skills/powerpoint-export-comparison/references/review-schema.md)\n\nThe Oria PowerPoint web add-in inserts the selected design as a picture. Use a supported Microsoft 365 desktop version to work with editable elements in PowerPoint. The separately installed Claude and ChatGPT connectors can export an editable PowerPoint file. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)",
+  "faq": [
+    {
+      "question": "How do I find the best AI PowerPoint generator for my brief?",
+      "answer": "Give each candidate the same brief revision. Render every export, verify the supplied facts, and try the same edits on the same objects. Compare those observations with explicit criteria and weights. [Example comparison](examples/shorebird-comparison.md)"
+    },
+    {
+      "question": "What does a raster-only slide mean?",
+      "answer": "The audit found embedded raster pictures without supported native indicators or unresolved objects. Check the slide in PowerPoint for any inherited or obscured content. [Audit scope](skills/pptx-editability-audit/references/audit-scope.md)"
+    },
+    {
+      "question": "Does detecting a native chart prove I can edit its data?",
+      "answer": "It indicates an internal chart part attached to the slide. Open the chart and use Edit Data to verify that the particular series can be changed. [Microsoft PresentationML structure](https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document)"
+    },
+    {
+      "question": "How are missing reviews handled?",
+      "answer": "Leave the criterion out of the candidate’s scores. The row stays pending and the overall weighted score waits until the candidate has an assessment for every criterion. [Review schema](skills/powerpoint-export-comparison/references/review-schema.md)"
+    },
+    {
+      "question": "Which Oria surfaces produce editable PowerPoint output?",
+      "answer": "The Claude and ChatGPT connectors can export an editable PowerPoint file. The PowerPoint add-in supports editing in supported desktop versions. The web add-in inserts a picture. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)"
+    }
+  ],
+  "sponsor": "Use or share the skills under MIT, or open an issue with synthetic inputs if you find a problem. For hosted slide design and PowerPoint export, see [Oria](https://www.oria.one/).",
+  "contributing": "Include a small synthetic PPTX or review file with the observed and expected behavior. Run the [offline tests](tests/README.md) before opening a pull request.",
+  "official_related": true,
+  "related": [
+    {
+      "name": "Oria PowerPoint Slide Size Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-powerpoint-slide-size-skills",
+      "why": "Check dimensions and modeled clipping before resizing an export."
+    },
+    {
+      "name": "Oria Convert Word to PowerPoint Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-word-to-powerpoint-skills",
+      "why": "Prepare a source-linked outline for an evaluation brief."
+    },
+    {
+      "name": "Oria PowerPoint Workflows",
+      "url": "https://github.com/andreworia/claude-pptx-skills",
+      "why": "Find related PowerPoint templates and OOXML workflows."
+    }
+  ],
+  "connection_url": "https://www.oria.one/resources/install-oria-in-claude-and-chatgpt"
+}

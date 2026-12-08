@@ -1,0 +1,7 @@
+{
+  "script": "skills/powerpoint-export-comparison/scripts/compare_exports.py",
+  "args": [
+    "shorebird-review.json"
+  ],
+  "expected": "expected.md"
+}

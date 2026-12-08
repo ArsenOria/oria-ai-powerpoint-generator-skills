@@ -1,0 +1,34 @@
+{
+  "brief": {
+    "id": "shorebird-may-2026-v1",
+    "title": "Shorebird survey briefing",
+    "requirements": [
+      "Use three slides for the May 2026 field review.",
+      "Report 48 observations across Dune edge (18), Tidal flat (16), and Creek mouth (14).",
+      "Keep the zone table and comparison chart editable for the next field update."
+    ]
+  },
+  "criteria": [
+    {"id": "facts", "label": "Brief accuracy", "weight": 40, "criterion": "The title, period, total, and three counts match the brief."},
+    {"id": "edit", "label": "Table and chart editability", "weight": 40, "criterion": "The zone table and comparison chart remain native objects the reviewer can edit."},
+    {"id": "layout", "label": "Readable layout", "weight": 20, "criterion": "The headings, values, and chart labels are legible in the rendered export."}
+  ],
+  "candidates": [
+    {
+      "id": "native", "label": "Native candidate", "brief_id": "shorebird-may-2026-v1", "inventory": "shorebird-native-audit.json",
+      "scores": {
+        "facts": {"score": 5, "slides": [1, 2, 3], "evidence": "The rendered deck shows May 2026, 48 observations, and zone counts of 18, 16, and 14."},
+        "edit": {"score": 5, "slides": [2, 3], "evidence": "The audit finds one native table and one native chart, with no slide-local pictures."},
+        "layout": {"score": 5, "slides": [1, 2, 3], "evidence": "The rendered headings, table entries, and comparison values are legible."}
+      }
+    },
+    {
+      "id": "mixed", "label": "Mixed candidate", "brief_id": "shorebird-may-2026-v1", "inventory": "shorebird-mixed-audit.json",
+      "scores": {
+        "facts": {"score": 5, "slides": [1, 2, 3], "evidence": "The rendered deck shows the same period, total, and three zone counts."},
+        "edit": {"score": 0, "slides": [2, 3], "evidence": "The table is a slide-sized image. The chart is an image with separate native heading text."},
+        "layout": {"score": 5, "slides": [1, 2, 3], "evidence": "The rendered headings, table entries, and comparison values are legible."}
+      }
+    }
+  ]
+}

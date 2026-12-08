@@ -1,0 +1,10 @@
+{
+  "name": "oria-ai-powerpoint-generator",
+  "description": "Audit editable PowerPoint content and compare exports against a shared brief.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/oria-ai-powerpoint-generator-skills"
+}

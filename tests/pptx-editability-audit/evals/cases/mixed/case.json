@@ -1,0 +1,7 @@
+{
+  "script": "skills/pptx-editability-audit/scripts/audit_pptx.py",
+  "args": [
+    "shorebird-mixed.pptx"
+  ],
+  "expected": "expected.md"
+}

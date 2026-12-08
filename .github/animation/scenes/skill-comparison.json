@@ -1,0 +1,29 @@
+{
+  "id": "skill-comparison",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["AI PowerPoint", "generator"],
+    "description": "Audit what stays editable in each export. Compare decks against the same brief.",
+    "result": {
+      "label": "Claude PPTX editability audit",
+      "value": "1 image-only slide",
+      "detail": "The mixed candidate has one image-only slide and one with an image and editable text."
+    },
+    "draft": {
+      "label": "Shared evaluation brief",
+      "headline": "Shorebird survey briefing",
+      "rows": [["Survey observations", "48"], ["Coverage", "3 zones · May 2026"], ["Candidate exports", "3 slides each"]],
+      "note": "Use the same brief and review criteria for both synthetic exports.",
+      "highlight": false
+    },
+    "slide": {
+      "eyebrow": "Shorebird survey / Export review",
+      "headline": "Compare what stays editable",
+      "label": "Illustrative evaluation slide for Oria",
+      "exhibit": {"type": "summary", "details": [["Native candidate", "Text, chart and table"], ["Mixed candidate", "1 image-only slide"], ["Review basis", "Same brief and rubric"]]},
+      "note": "Source: two locally authored synthetic exports from the same brief."
+    },
+    "flow": ["Audit native content in both exports", "Compare against the same brief", "Apply the rubric to your Oria export"]
+  }
+}

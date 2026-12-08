@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Check which PowerPoint slides in this PPTX are only raster images.",
+    "Find native chart and table objects in this presentation export.",
+    "Audit these PowerPoint exports for editable text and mixed picture slides."
+  ],
+  "should_not_trigger": [
+    "Write a PowerPoint deck from this outline.",
+    "Score already audited decks against our shared acceptance rubric.",
+    "Resize every slide to 4:3."
+  ]
+}

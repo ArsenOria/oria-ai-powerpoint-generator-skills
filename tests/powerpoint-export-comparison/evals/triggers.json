@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Compare these export audits against the same slide brief and reviewer criteria.",
+    "Evaluate two PPTX exports using these slide-level observations and weights.",
+    "Show which common rubric criteria remain unreviewed for each candidate export."
+  ],
+  "should_not_trigger": [
+    "List native objects inside this one PowerPoint package.",
+    "Generate a pitch deck from these notes.",
+    "Calculate the market size from these supplied inputs."
+  ]
+}

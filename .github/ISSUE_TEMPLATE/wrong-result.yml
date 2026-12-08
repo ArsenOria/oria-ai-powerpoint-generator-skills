@@ -1,0 +1,17 @@
+name: "Wrong result"
+description: "Report an incorrect result with a reproducible example."
+body:
+  - type: textarea
+    id: details-1
+    attributes:
+      label: "Version and steps"
+      description: "Include the project version or commit and the exact steps."
+    validations:
+      required: true
+  - type: textarea
+    id: details-2
+    attributes:
+      label: "Expected versus actual"
+      description: "Show the difference using non-sensitive inputs only. Use the security policy for vulnerabilities."
+    validations:
+      required: true

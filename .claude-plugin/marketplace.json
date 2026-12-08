@@ -1,0 +1,14 @@
+{
+  "name": "oria-ai-powerpoint-generator-skills",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-ai-powerpoint-generator",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Audit editable PowerPoint content and compare exports against a shared brief."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+name: "Platform changed"
+description: "Report a change to an upstream platform (for example a LinkedIn filter or URL parameter) or an input format."
+body:
+  - type: textarea
+    id: details-1
+    attributes:
+      label: "Platform and change"
+      description: "What changed, when, and what workflow is affected?"
+    validations:
+      required: true
+  - type: textarea
+    id: details-2
+    attributes:
+      label: "Public reference or sample"
+      description: "Share an official link or a small non-sensitive example showing the change."
+    validations:
+      required: true

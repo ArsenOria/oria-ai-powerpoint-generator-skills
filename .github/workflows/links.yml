@@ -1,0 +1,46 @@
+name: Check local README links
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  readme-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Check generated README targets without requesting third-party URLs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import html
+          import re
+          from urllib.parse import unquote, urlsplit
+
+          root = Path.cwd().resolve()
+          source = (root / 'README.md').read_text(encoding='utf-8-sig')
+          source = re.sub(r'^\s*(```+|~~~+).*?^\s*\1\s*$', '', source, flags=re.M | re.S)
+          markdown_links = re.findall(r'\]\(<?([^\s)>]+)>?\)', source)
+          html_links = re.findall(r"\b(?:href|src|srcset)\s*=\s*[\"']([^\"']+)[\"']", source)
+          missing = []
+          for raw in markdown_links + html_links:
+              href = html.unescape(raw)
+              target = urlsplit(href)
+              if target.scheme or target.netloc or not target.path:
+                  continue
+              local = (root / unquote(target.path)).resolve()
+              if not local.is_relative_to(root) or not local.exists():
+                  missing.append(href)
+          if missing:
+              raise SystemExit('Missing or unsafe local README targets: ' + ', '.join(sorted(set(missing))))
+          print('Local README link and media targets exist.')
+          PY

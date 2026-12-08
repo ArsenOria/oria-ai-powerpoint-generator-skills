@@ -1,0 +1,51 @@
+{
+  "project": "Oria - Best AI PowerPoint Generator Evaluation Skills for Claude",
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "release_summary": [
+    "Audit native PowerPoint objects and mixed or image-only content in presentation order.",
+    "Compare audited exports under the same brief and a weighted reviewer rubric.",
+    "Ship paired synthetic export examples, four exact-output evals, and two recorded Claude Code runs."
+  ],
+  "independent": false,
+  "sources": [
+    {
+      "name": "Oria",
+      "url": "https://www.oria.one/",
+      "role": "Published Oria branding and product identity."
+    },
+    {
+      "name": "Oria connection FAQ",
+      "url": "https://www.oria.one/docs/connect/faq",
+      "role": "PowerPoint desktop and web behavior, and editable exports from Claude and ChatGPT connectors."
+    },
+    {
+      "name": "Oria billing and usage",
+      "url": "https://www.oria.one/docs/billing/overview",
+      "role": "Plan and usage details for the separate product."
+    },
+    {
+      "name": "Oria support",
+      "url": "https://www.oria.one/docs/help/contact",
+      "role": "Published contact address for the maintainers."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    },
+    {
+      "name": "Microsoft PresentationML structure",
+      "url": "https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document",
+      "role": "Native slide, shape, picture, table, chart, and relationship-based presentation structure."
+    }
+  ],
+  "security": {
+    "mode": "email",
+    "address": "support@oria.one"
+  },
+  "python_unittest": true
+}

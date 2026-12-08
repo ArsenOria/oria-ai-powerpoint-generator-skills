@@ -1,0 +1,17 @@
+name: "Propose a skill or rule"
+description: "Suggest a new skill, filter or rule with a concrete input and expected result."
+body:
+  - type: textarea
+    id: details-1
+    attributes:
+      label: "Proposal"
+      description: "What user problem does it address, and what should the skill return?"
+    validations:
+      required: true
+  - type: textarea
+    id: details-2
+    attributes:
+      label: "Sample and expected result"
+      description: "Use a small, invented input and explain the expected output."
+    validations:
+      required: true
